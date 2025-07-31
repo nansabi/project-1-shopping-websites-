@@ -1,0 +1,596 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'poppins';
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 8px;
+  background-color: rgb(9, 159, 84);
+  color: beige;
+
+}
+
+.navbar-links {
+  display: flex;
+  column-gap: 50px;
+  align-items: center;
+}
+
+.navbar-link {
+  text-align: center;
+  width: 100px;
+  height: 30px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-link a {
+  text-decoration: none;
+  color: white;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-link a {
+  text-decoration: none !important;
+  color: white;
+}
+
+.product-search {
+  position: relative;
+}
+
+.navbar-link a:hover {
+  background-color: rgb(153, 228, 190);
+  border: none;
+  border-radius: 20px;
+  padding: 5px;
+}
+
+.cart-icon {
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-menu-toggle {
+    display: none;
+}
+
+.side-navbar {
+    background-color: rgb(67, 234, 134);
+    width: 40%;
+    height: 100%;
+    color: green;
+    position: fixed;
+    top: 0px;
+    padding: 30px;
+    left: -70%;
+    transition: 2s;
+}
+
+.side-navbar a {
+    color: aliceblue;
+    padding: 20px;
+    margin: 20px;
+    text-decoration: none;
+    padding-bottom: 20px;
+
+}
+
+.side-navbar-link {
+    margin-bottom: 50px;
+}
+
+.side-navbar-link:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+
+.header-section {
+  height: 100vh;
+  /* Full screen height or use 400px if you want fixed height */
+  background-image: url("your-image.jpg");
+  /* Replace with your image path */
+  background-size: cover;
+  /* ✅ Fits and crops to cover */
+  background-position: center;
+  /* ✅ Keeps focus center */
+  background-repeat: no-repeat;
+  position: relative;
+  color: white;
+}
+
+.header-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.cart-icon:hover {
+  background-color: rgb(153, 228, 190);
+  cursor: pointer;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+
+.product-search input {
+  padding: 8px 35px 8px 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  width: 200px;
+}
+
+.product-search input:focus {
+  outline: none;
+}
+
+.product-search .fa-magnifying-glass {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+  pointer-events: none;
+}
+
+.product-search input {
+  border: none;
+}
+
+.product-search input:focus {
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.header-section {
+  height: 650px;
+  background-image: url("pic-1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.header-content {
+  position: absolute;
+  top: 45%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: rgb(46, 96, 38);
+  font-size: 25px;
+  flex-wrap: wrap;
+}
+
+.header-button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: rgb(9, 159, 84);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.header-button:hover {
+  background-color: rgb(6, 130, 70);
+}
+
+.header-headings,
+.header-paragraphs,
+.header-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  /* Wrap items if screen is small */
+  gap: 20px;
+}
+
+.boxs {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 8%;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.box-1 {
+  background-color: white;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border: none;
+  border-radius: 10px;
+  width: 300px;
+  height: 400px;
+  padding: 10px;
+  margin: 50px;
+  text-align: center;
+  font-size: medium;
+  flex-wrap: wrap;
+  object-fit: cover;
+}
+
+.btn-1 {
+  margin-top: 0%;
+}
+
+.box-1:hover {
+  transform: scale(1.1);
+  background-color: rgba(4, 255, 0, 0.05);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.craving-container {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.craving-container h2 {
+  position: absolute;
+  top: 10%;
+  color: rgb(14, 233, 98);
+}
+.box-1 {
+  height: 50%;
+}
+.btn-1 {
+  padding: 10px 20px;
+  border-radius: 15px;
+  background-color: rgb(9, 159, 84);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-bottom:5px ;
+}
+
+.box-1 h3 {
+  color: rgb(14, 233, 98);
+}
+.container {
+  display: flex;
+  flex-wrap: nowrap;          /* ❌ Prevent wrapping to next line */
+  overflow-x: auto;           /* ✅ Enable horizontal scroll if needed */
+  gap: 20px;                  /* Optional: space between boxes */
+  padding: 20px;
+}
+
+.box-1 {
+  flex: 0 0 auto;             /* ✅ Keep fixed width, don't shrink */
+  width: 250px;
+  height: 400px;
+  background-color: white;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+.container {
+  -ms-overflow-style: none;  /* IE/Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.Fruit-section{
+  position: relative;
+}
+.Fruits-section h2{
+  position: absolute;
+  left: 45%;
+  color:rgb(14, 233, 98);
+}
+.box-2{
+  flex: 0 0 auto;             /* ✅ Keep fixed width, don't shrink */
+  width: 400px;
+  height: 350px;
+  background-color: white;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  margin-top: 5%;
+}
+.box-2:hover{
+  transform: scale(1.1);
+  background-color: rgba(4, 255, 0, 0.05);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.grains-section{
+  position: relative;
+}
+
+.grains-section h2{
+  position: absolute;
+  left: 45%;
+  color:rgb(14, 233, 98);
+}
+.Dairy{
+  position: relative;
+}
+.Dairy h2{
+  position: absolute;
+  left: 45%;
+  color:rgb(14, 233, 98);
+}
+.price-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: rgb(14, 233, 98);
+  color: white;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 10px;
+  display: none;
+  font-family: 'Poppins', sans-serif;
+}
+.box-2 {
+  position: relative;
+  transition: transform 0.3s ease;
+}
+.box-2:hover .price-tag {
+  display: block;
+}
+.container-1 h1 {
+    text-align: center;
+    margin-top: 5%;
+    color:rgb(2, 78, 20) ;
+}
+
+
+.contact {
+  background-color: #f7f7f7;
+  padding: 50px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+.form-container {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 60px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+}
+
+.form-container input,
+.form-container textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s ease;
+  margin-right: 10px;
+}
+
+.form-container input:focus,
+.form-container textarea:focus {
+  border-color: #4CAF50;
+}
+
+.form-container textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-container button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-container button:hover {
+  background-color: #45a049;
+}
+
+
+.footer {
+    margin-top: 20px;
+    background-color: rgb(103, 246, 136);
+    box-shadow: rgba(143, 55, 121, 0.2) 0px 7px 29px 0px;
+    color: black;
+    padding: 50px;
+}
+.box-2 h3{
+  color:rgb(14, 233, 98);
+}
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .navbar-links {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .header-content {
+    top: 55%;
+    left: 50%;
+    font-size: 18px;
+  }
+
+  .boxs, .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box-1, .box-2 {
+    width: 90%;
+    margin: 20px 0;
+  }
+
+  .form-container {
+    padding: 30px 20px;
+    width: 100%;
+  }
+
+  .form-container button {
+    width: 100%;
+  }
+
+  .Fruits-section h2,
+  .grains-section h2,
+  .Dairy h2 {
+    left: 30%;
+    font-size: 20px;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 30px;
+  }
+  .form-container{
+    width: 70%;
+  }
+  .form-container input{
+    width: 80%;
+  }
+  .form-container textarea{
+    width: 80%;
+  }
+}
+@media (max-width: 600px) {
+  /* Center all h2 section titles */
+  .Fruits-section h2,
+  .grains-section h2,
+  .Dairy h2,
+  .craving-container h2 {
+    position: static;      /* remove absolute positioning */
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: rgb(14, 233, 98);
+  }
+
+  /* Ensure box layout stacks vertically */
+  .boxs,
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Optional: spacing for headings above each section */
+  .Fruits-section,
+  .grains-section,
+  .Dairy,
+  .craving-container {
+    padding-top: 30px;
+  }
+}
+@media screen and (max-width:600px) {
+    .navbar-menu-toggle {
+        display: block;
+    }
+
+    .navbar-links {
+        display: none;
+    }
+
+    .side-navbar {
+        display: block;
+    }
+}
+/* Add this inside your CSS (already partially done by you) */
+@media screen and (max-width: 600px) {
+  .navbar-menu-toggle {
+    display: block;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: 10px;
+  }
+
+  .navbar-links {
+    display: none;
+  }
+
+  .side-navbar {
+    position: fixed;
+    top: 0;
+    left: -80%; /* Hidden by default */
+    width: 70%;
+    height: 100%;
+    background-color: rgb(67, 234, 134);
+    padding: 30px 20px;
+    transition: left 0.3s ease;
+    z-index: 999;
+    box-shadow: rgba(0, 0, 0, 0.2) 5px 0px 20px;
+    transition: 2s;
+  }
+
+  .side-navbar.active {
+    left: 0%;
+  }
+
+  .side-navbar-links {
+    margin-top: 40px;
+  }
+
+  .side-navbar-link {
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+
+  .side-navbar-link a {
+    color: white;
+    text-decoration: none;
+  }
+
+  .side-navbar-link a:hover {
+    text-decoration: underline;
+  }
+
+  .side-navbar i.fa-xmark {
+    font-size: 24px;
+    cursor: pointer;
+    color: rgb(6, 60, 17);
+  }
+}
+
